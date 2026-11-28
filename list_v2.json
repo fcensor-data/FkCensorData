@@ -3461,6 +3461,11 @@
         "30212997": {
           "title": "Трэп хата"
         },
+        "33790386": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/33790386.lrc?v=1795897887"
+          }
+        },
         "34468568": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/34468568.lrc?v=1795089906"
@@ -10702,6 +10707,11 @@
               "durationMs": 196532,
               "id": 29863100,
               "v": 1795894598
+            },
+            {
+              "durationMs": 236000,
+              "id": 33790386,
+              "v": 1795897887
             },
             {
               "durationMs": 195860,
