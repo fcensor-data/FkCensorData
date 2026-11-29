@@ -1256,6 +1256,45 @@
             ]
           ]
         },
+        "2000000020": {
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000020.jpg",
+          "releaseDate": "2019-06-21T00:00:00+03:00",
+          "title": "Ненаход",
+          "volumes": [
+            [
+              {
+                "id": "600000001000221"
+              },
+              {
+                "id": "600000001000222"
+              },
+              {
+                "id": "600000001000223"
+              },
+              {
+                "id": "600000001000224"
+              },
+              {
+                "id": "600000001000225"
+              },
+              {
+                "id": "600000001000226"
+              },
+              {
+                "id": "600000001000227"
+              },
+              {
+                "id": "600000001000228"
+              }
+            ]
+          ]
+        },
         "23211206": {
           "volumes": [
             [
@@ -7224,6 +7263,99 @@
             }
           ],
           "title": "Narcos"
+        },
+        "600000001000221": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000221.txt?v=1795958709"
+          },
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "title": "Ненаход"
+        },
+        "600000001000222": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000222.lrc?v=1795958709"
+          },
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "title": "Я тут"
+        },
+        "600000001000223": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000223.lrc?v=1795958709"
+          },
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "title": "Они Следят"
+        },
+        "600000001000224": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000224.lrc?v=1795958709"
+          },
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "title": "Стопкран"
+        },
+        "600000001000225": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000225.txt?v=1795958709"
+          },
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "title": "Мир Гарь"
+        },
+        "600000001000226": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000226.lrc?v=1795958709"
+          },
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "title": "Заплатить"
+        },
+        "600000001000227": {
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "title": "Мёртвая карьера"
+        },
+        "600000001000228": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000228.lrc?v=1795958709"
+          },
+          "artists": [
+            {
+              "id": 5934411,
+              "name": "DK"
+            }
+          ],
+          "title": "Не базарь"
         },
         "60441406": {
           "__fckCensor": {
@@ -13438,6 +13570,46 @@
               "durationMs": 169874,
               "id": 600000001000220,
               "v": 1795957388
+            },
+            {
+              "durationMs": 160455,
+              "id": 600000001000221,
+              "v": 1795958706
+            },
+            {
+              "durationMs": 177692,
+              "id": 600000001000222,
+              "v": 1795958706
+            },
+            {
+              "durationMs": 211875,
+              "id": 600000001000223,
+              "v": 1795958707
+            },
+            {
+              "durationMs": 182728,
+              "id": 600000001000224,
+              "v": 1795958707
+            },
+            {
+              "durationMs": 156923,
+              "id": 600000001000225,
+              "v": 1795958708
+            },
+            {
+              "durationMs": 202969,
+              "id": 600000001000226,
+              "v": 1795958708
+            },
+            {
+              "durationMs": 183139,
+              "id": 600000001000227,
+              "v": 1795958709
+            },
+            {
+              "durationMs": 215349,
+              "id": 600000001000228,
+              "v": 1795958709
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/%%"
