@@ -4094,6 +4094,11 @@
           },
           "title": "Моли вода"
         },
+        "149184356": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149184356.lrc?v=1795972966"
+          }
+        },
         "149218189": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149218189.txt?v=1795089906"
@@ -14478,6 +14483,11 @@
               "durationMs": 152903,
               "id": 149184355,
               "v": 1795972942
+            },
+            {
+              "durationMs": 218323,
+              "id": 149184356,
+              "v": 1795972966
             },
             {
               "durationMs": 130775,
