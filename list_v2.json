@@ -8035,6 +8035,11 @@
         "91340238": {
           "coverUri": "avatars.yandex.net/get-music-content/4382102/bb010436.a.18170107-1/%%"
         },
+        "92592756": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/92592756.lrc?v=1795969613"
+          }
+        },
         "9285156": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/9285156.txt?v=1795896521"
@@ -14241,6 +14246,11 @@
               "durationMs": 87040,
               "id": 88076486,
               "v": 1795966356
+            },
+            {
+              "durationMs": 105927,
+              "id": 92592756,
+              "v": 1795969613
             },
             {
               "durationMs": 112980,
