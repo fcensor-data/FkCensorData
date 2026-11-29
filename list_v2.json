@@ -4100,6 +4100,11 @@
         "22436": {
           "title": "Smack That"
         },
+        "23090234": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/23090234.lrc?v=1795959273"
+          }
+        },
         "25168290": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/25168290.lrc?v=1795951892"
@@ -13020,6 +13025,11 @@
               "durationMs": 234146,
               "id": 5405502,
               "v": 1795914785
+            },
+            {
+              "durationMs": 176932,
+              "id": 23090234,
+              "v": 1795959273
             },
             {
               "durationMs": 205845,
