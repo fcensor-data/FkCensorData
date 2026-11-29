@@ -7788,6 +7788,12 @@
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/69208764.lrc?v=1795898223"
           }
         },
+        "70155206": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/70155206.lrc?v=1795966464"
+          },
+          "title": "Торчи"
+        },
         "70524316": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/70524316.lrc?v=1795089906"
@@ -14120,6 +14126,11 @@
               "durationMs": 186044,
               "id": 60220897,
               "v": 1795966135
+            },
+            {
+              "durationMs": 54073,
+              "id": 70155206,
+              "v": 1795966464
             },
             {
               "durationMs": 155115,
