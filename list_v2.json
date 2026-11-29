@@ -6231,6 +6231,9 @@
           "title": "Жизнь"
         },
         "600000001000168": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000168.lrc?v=1795913950"
+          },
           "artists": [
             {
               "id": 17091859,
