@@ -554,6 +554,48 @@
             ]
           ]
         },
+        "18298826": {
+          "volumes": [
+            [
+              {
+                "id": "25427164"
+              },
+              {
+                "id": "25427165"
+              },
+              {
+                "id": "25427166"
+              },
+              {
+                "id": "600000001000231"
+              },
+              {
+                "id": "25427168"
+              },
+              {
+                "id": "25427169"
+              },
+              {
+                "id": "25427170"
+              },
+              {
+                "id": "25427171"
+              },
+              {
+                "id": "25427172"
+              },
+              {
+                "id": "25427173"
+              },
+              {
+                "id": "600000001000232"
+              },
+              {
+                "id": "600000001000233"
+              }
+            ]
+          ]
+        },
         "18426229": {
           "volumes": [
             [
@@ -4341,6 +4383,16 @@
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/25319594.lrc?v=1794846703"
           }
         },
+        "25427164": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/25427164.lrc?v=1795970731"
+          }
+        },
+        "25427169": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/25427169.lrc?v=1795970731"
+          }
+        },
         "25738207": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/25738207.lrc?v=1795867800"
@@ -7730,6 +7782,36 @@
             }
           ],
           "title": "М.Л.Д"
+        },
+        "600000001000231": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000231.lrc?v=1795970731"
+          },
+          "artists": [
+            {
+              "id": 3313381,
+              "name": "ЛСП"
+            }
+          ],
+          "title": "Номера"
+        },
+        "600000001000232": {
+          "artists": [
+            {
+              "id": 3313381,
+              "name": "ЛСП"
+            }
+          ],
+          "title": "Дурак и молния"
+        },
+        "600000001000233": {
+          "artists": [
+            {
+              "id": 3313381,
+              "name": "ЛСП"
+            }
+          ],
+          "title": "Truth Gon'Hurt You"
         },
         "60441406": {
           "__fckCensor": {
@@ -14177,6 +14259,51 @@
         {
           "trackIds": [
             {
+              "durationMs": 208666,
+              "id": 25427164,
+              "v": 1795970725
+            },
+            {
+              "durationMs": 181917,
+              "id": 25427165,
+              "v": 1795970726
+            },
+            {
+              "durationMs": 158589,
+              "id": 25427166,
+              "v": 1795970726
+            },
+            {
+              "durationMs": 218666,
+              "id": 25427168,
+              "v": 1795970727
+            },
+            {
+              "durationMs": 182727,
+              "id": 25427169,
+              "v": 1795970728
+            },
+            {
+              "durationMs": 217887,
+              "id": 25427170,
+              "v": 1795970728
+            },
+            {
+              "durationMs": 248320,
+              "id": 25427171,
+              "v": 1795970729
+            },
+            {
+              "durationMs": 196127,
+              "id": 25427172,
+              "v": 1795970729
+            },
+            {
+              "durationMs": 226900,
+              "id": 25427173,
+              "v": 1795970730
+            },
+            {
               "durationMs": 214491,
               "id": 36623736,
               "v": 1795968297
@@ -14315,6 +14442,21 @@
               "durationMs": 185287,
               "id": 600000001000230,
               "v": 1795969677
+            },
+            {
+              "durationMs": 238972,
+              "id": 600000001000231,
+              "v": 1795970727
+            },
+            {
+              "durationMs": 148144,
+              "id": 600000001000232,
+              "v": 1795970731
+            },
+            {
+              "durationMs": 211226,
+              "id": 600000001000233,
+              "v": 1795970731
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_16/refs/heads/main/tracks/%%"
