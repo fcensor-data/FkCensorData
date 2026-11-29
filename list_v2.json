@@ -4129,6 +4129,11 @@
         "36360202": {
           "durationMs": 186577
         },
+        "36360205": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36360205.lrc?v=1795955610"
+          }
+        },
         "36620592": {
           "__fckCensor": {},
           "artists": [
@@ -12543,6 +12548,11 @@
               "durationMs": 222803,
               "id": 36360198,
               "v": 1795955510
+            },
+            {
+              "durationMs": 130642,
+              "id": 36360205,
+              "v": 1795955610
             },
             {
               "durationMs": 178952,
