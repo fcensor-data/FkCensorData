@@ -1728,6 +1728,42 @@
             ]
           ]
         },
+        "42874774": {
+          "volumes": [
+            [
+              {
+                "id": "600000001000179"
+              },
+              {
+                "id": "97277431"
+              },
+              {
+                "id": "97277432"
+              },
+              {
+                "id": "97277434"
+              },
+              {
+                "id": "600000001000180"
+              },
+              {
+                "id": "97277436"
+              },
+              {
+                "id": "97277437"
+              },
+              {
+                "id": "97277438"
+              },
+              {
+                "id": "97277439"
+              },
+              {
+                "id": "97277440"
+              }
+            ]
+          ]
+        },
         "43226379": {
           "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000009.jpg",
           "volumes": [
@@ -6407,6 +6443,30 @@
             }
           ],
           "title": "Исповедь"
+        },
+        "600000001000179": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000179.lrc?v=1795942811"
+          },
+          "artists": [
+            {
+              "id": 10065389,
+              "name": "Scally Milano"
+            }
+          ],
+          "title": "Гнида"
+        },
+        "600000001000180": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000180.lrc?v=1795942811"
+          },
+          "artists": [
+            {
+              "id": 10065389,
+              "name": "Scally Milano"
+            }
+          ],
+          "title": "Broke and Ugly"
         },
         "60441406": {
           "__fckCensor": {
@@ -12059,6 +12119,26 @@
               "v": 1795940965
             },
             {
+              "durationMs": 100000,
+              "id": 97277437,
+              "v": 1795942809
+            },
+            {
+              "durationMs": 164289,
+              "id": 97277438,
+              "v": 1795942810
+            },
+            {
+              "durationMs": 66207,
+              "id": 97277439,
+              "v": 1795942811
+            },
+            {
+              "durationMs": 70154,
+              "id": 97277440,
+              "v": 1795942811
+            },
+            {
               "durationMs": 120046,
               "id": 105785049,
               "v": 1795914098
@@ -12132,6 +12212,16 @@
               "durationMs": 196181,
               "id": 600000001000178,
               "v": 1795940966
+            },
+            {
+              "durationMs": 164400,
+              "id": 600000001000179,
+              "v": 1795942808
+            },
+            {
+              "durationMs": 114211,
+              "id": 600000001000180,
+              "v": 1795942809
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_15/refs/heads/main/tracks/%%"
