@@ -3580,6 +3580,11 @@
           },
           "title": "Опиаты Круг"
         },
+        "148716972": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148716972.lrc?v=1795953043"
+          }
+        },
         "148716973": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/148716973.lrc?v=1795877730"
@@ -12653,6 +12658,11 @@
               "durationMs": 211069,
               "id": 138583614,
               "v": 1795914079
+            },
+            {
+              "durationMs": 183507,
+              "id": 148716972,
+              "v": 1795953043
             },
             {
               "durationMs": 141386,
