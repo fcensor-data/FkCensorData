@@ -1010,6 +1010,24 @@
             ]
           ]
         },
+        "2000000019": {
+          "artists": [
+            {
+              "id": 17091859,
+              "name": "dekma"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000019.png",
+          "releaseDate": "2021-07-24T00:00:00+03:00",
+          "title": "KILL YOUR FAMILY",
+          "volumes": [
+            [
+              {
+                "id": "600000001000168"
+              }
+            ]
+          ]
+        },
         "23211206": {
           "volumes": [
             [
@@ -6211,6 +6229,15 @@
             }
           ],
           "title": "Жизнь"
+        },
+        "600000001000168": {
+          "artists": [
+            {
+              "id": 17091859,
+              "name": "dekma"
+            }
+          ],
+          "title": "KILL YOUR FAMILY"
         },
         "60441406": {
           "__fckCensor": {
@@ -11806,6 +11833,11 @@
               "durationMs": 123453,
               "id": 600000001000167,
               "v": 1795897404
+            },
+            {
+              "durationMs": 345704,
+              "id": 600000001000168,
+              "v": 1795913833
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_14/refs/heads/main/tracks/%%"
