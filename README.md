@@ -16,6 +16,7 @@
 |  | Жизнь |  |
 |  | Жизнь после смерти |  |
 |  | Кристаллические лярвы |  |
+|  | М.Л.Д |  |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/18132539/81e8cd91.a.41655997-2/200x200"> | [С\*кси Брюнетка](https://music.yandex.ru/track/137804024) | [!nnoluvv](https://music.yandex.ru/artist/23210208) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/20305588/35e62b93.a.27584063-2/200x200"> | [$Ieg Kla$](https://music.yandex.ru/track/51998064) | [1.Kla$](https://music.yandex.ru/artist/4471427) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/21498071/c4beaf6f.a.34406871-2/200x200"> | [Я тебя никому не отдам (Gipsydance)](https://music.yandex.ru/track/114343051) | [1.Kla$](https://music.yandex.ru/artist/4471427) |
@@ -1972,7 +1973,7 @@
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/4388221/0705bde7.a.18298826-1/200x200"> | [Коктейль](https://music.yandex.ru/track/25427165) | [ЛСП](https://music.yandex.ru/artist/3313381) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/4399834/0415f8b8.a.17439837-1/200x200"> | [Конец света](https://music.yandex.ru/track/34972348) | [ЛСП](https://music.yandex.ru/artist/3313381) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/4388221/0705bde7.a.18298826-1/200x200"> | [Лилвэйн](https://music.yandex.ru/track/25427173) | [ЛСП](https://music.yandex.ru/artist/3313381) |
-| <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16450533/aec96571.a.2999117-4/200x200"> | [М.Л.Д](https://music.yandex.ru/album/2999117) | [ЛСП](https://music.yandex.ru/artist/3313381) |
+| <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16450533/aec96571.a.2999117-4/200x200"> | [М.L.D](https://music.yandex.ru/album/2999117) | [ЛСП](https://music.yandex.ru/artist/3313381) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/4399834/0415f8b8.a.17439837-1/200x200"> | [Монетка](https://music.yandex.ru/track/34972337) | [ЛСП](https://music.yandex.ru/artist/3313381) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/15682289/71ba91ec.a.27623312-2/200x200"> | [Монополия](https://music.yandex.ru/track/117929982) | [ЛСП](https://music.yandex.ru/artist/3313381) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/15682289/71ba91ec.a.27623312-2/200x200"> | [Не убежал](https://music.yandex.ru/track/97150037) | [ЛСП](https://music.yandex.ru/artist/3313381) |
