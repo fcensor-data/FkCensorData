@@ -420,6 +420,7 @@
 |  | [Ты любишь травку](https://music.yandex.ru/track/110945091) | [CUPSIZE](https://music.yandex.ru/artist/10946087) |
 |  | [я схавал опиат](https://music.yandex.ru/track/110945088) | [CUPSIZE](https://music.yandex.ru/artist/10946087) |
 |  | [Папик](https://music.yandex.ru/track/110945085) | [CUPSIZE](https://music.yandex.ru/artist/10946087), [17 SEVENTEEN](https://music.yandex.ru/artist/8176408) |
+| <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16334817/3990b551.a.22868029-2/200x200"> | [МИСТЕР ДЖОУЛЬ](https://music.yandex.ru/track/105530632) | [D46L.O](https://music.yandex.ru/artist/7849033) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10874616/1613cd76.a.30471239-1/200x200"> | [Memory](https://music.yandex.ru/track/119454084) | [dabbackwood](https://music.yandex.ru/artist/16738467) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16616584/e135a79d.a.39145132-1/200x200"> | [OXIDE](https://music.yandex.ru/track/132344542) | [dabbackwood](https://music.yandex.ru/artist/16738467) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10874616/1613cd76.a.30471239-1/200x200"> | [Shit Happens](https://music.yandex.ru/track/119454076) | [dabbackwood](https://music.yandex.ru/artist/16738467) |
