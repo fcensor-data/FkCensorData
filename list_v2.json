@@ -8349,6 +8349,11 @@
         "70748121": {
           "durationMs": 91271
         },
+        "71254429": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/71254429.txt?v=1796058143"
+          }
+        },
         "71650516": {
           "__fckCensor": {},
           "artists": [
@@ -15301,6 +15306,11 @@
               "durationMs": 157910,
               "id": 70679266,
               "v": 1796057418
+            },
+            {
+              "durationMs": 147644,
+              "id": 71254429,
+              "v": 1796058143
             },
             {
               "durationMs": 147722,
