@@ -4513,6 +4513,11 @@
         "146081636": {
           "title": "Район торчит"
         },
+        "146354305": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/146354305.txt?v=1796160086"
+          }
+        },
         "146521531": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/146521531.lrc?v=1795901229"
@@ -16582,6 +16587,11 @@
               "durationMs": 128026,
               "id": 142082443,
               "v": 1796158449
+            },
+            {
+              "durationMs": 195239,
+              "id": 146354305,
+              "v": 1796160086
             },
             {
               "durationMs": 136803,
