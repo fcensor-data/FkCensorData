@@ -83,6 +83,7 @@
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10092855/9eeaed36.a.28368509-1/200x200"> | [Басота](https://music.yandex.ru/track/119616234) | [4К](https://music.yandex.ru/artist/7310989) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10099790/d3702e66.a.32528747-1/200x200"> | [Без палева](https://music.yandex.ru/track/63607800) | [4К](https://music.yandex.ru/artist/7310989) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10099790/d3702e66.a.32528747-1/200x200"> | [Если чё](https://music.yandex.ru/track/63607783) | [4К](https://music.yandex.ru/artist/7310989) |
+| <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/5576540/9011bd08.a.21537113-1/200x200"> | [Заебись](https://music.yandex.ru/track/69236304) | [4К](https://music.yandex.ru/artist/7310989) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10099790/d3702e66.a.32528747-1/200x200"> | [Крайне аккуратно](https://music.yandex.ru/track/63607797) | [4К](https://music.yandex.ru/artist/7310989) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10099790/d3702e66.a.32528747-1/200x200"> | [Матовый](https://music.yandex.ru/track/63607794) | [4К](https://music.yandex.ru/artist/7310989) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10099790/d3702e66.a.32528747-1/200x200"> | [Милиция](https://music.yandex.ru/track/63607788) | [4К](https://music.yandex.ru/artist/7310989) |
