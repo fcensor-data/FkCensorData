@@ -5648,6 +5648,11 @@
           },
           "title": "Метамфетамир"
         },
+        "42761148": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/42761148.lrc?v=1796253341"
+          }
+        },
         "42832392": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/42832392.lrc?v=1795898390"
@@ -16823,6 +16828,11 @@
         },
         {
           "trackIds": [
+            {
+              "durationMs": 204240,
+              "id": 42761148,
+              "v": 1796253341
+            },
             {
               "durationMs": 138958,
               "id": 96311478,
