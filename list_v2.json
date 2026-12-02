@@ -4778,6 +4778,11 @@
         "149870633": {
           "durationMs": 190566
         },
+        "149966062": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/149966062.lrc?v=1796253019"
+          }
+        },
         "150160800": {
           "__fckCensor": {
             "insertionIndex": 50
@@ -16812,6 +16817,11 @@
               "durationMs": 138958,
               "id": 96311478,
               "v": 1796252992
+            },
+            {
+              "durationMs": 261473,
+              "id": 149966062,
+              "v": 1796253019
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%"
