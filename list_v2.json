@@ -5912,6 +5912,11 @@
           },
           "title": "Кокаин"
         },
+        "46948485": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/46948485.lrc?v=1796253659"
+          }
+        },
         "46951657": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/46951657.lrc?v=1796088565"
@@ -16908,6 +16913,11 @@
               "durationMs": 204240,
               "id": 42761148,
               "v": 1796253341
+            },
+            {
+              "durationMs": 182922,
+              "id": 46948485,
+              "v": 1796253659
             },
             {
               "durationMs": 200000,
