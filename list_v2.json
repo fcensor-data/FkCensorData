@@ -5776,6 +5776,11 @@
           "coverUri": "t2.genius.com/unsafe/%%/https%3A%2F%2Fimages.genius.com%2Fe9c0c554e35ce5341710e42794984e6c.1000x1000x1.jpg",
           "title": "Песня росгвардейца"
         },
+        "44880617": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/44880617.lrc?v=1796253870"
+          }
+        },
         "44950137": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/44950137.lrc?v=1794846703"
@@ -16933,6 +16938,11 @@
               "durationMs": 204240,
               "id": 42761148,
               "v": 1796253341
+            },
+            {
+              "durationMs": 228049,
+              "id": 44880617,
+              "v": 1796253870
             },
             {
               "durationMs": 182922,
