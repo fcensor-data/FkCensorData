@@ -2940,6 +2940,48 @@
             ]
           ]
         },
+        "6130741": {
+          "volumes": [
+            [
+              {
+                "id": "36244981"
+              },
+              {
+                "id": "36244982"
+              },
+              {
+                "id": "45650034"
+              },
+              {
+                "id": "45650036"
+              },
+              {
+                "id": "36244990"
+              },
+              {
+                "id": "45650037"
+              },
+              {
+                "id": "36244992"
+              },
+              {
+                "id": "36244994"
+              },
+              {
+                "id": "36244996"
+              },
+              {
+                "id": "36244998"
+              },
+              {
+                "id": "36245002"
+              },
+              {
+                "id": "36245003"
+              }
+            ]
+          ]
+        },
         "6958281": {
           "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/6958281.jpg",
           "volumes": [
@@ -5456,6 +5498,51 @@
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36161925.lrc?v=1795901229"
           }
         },
+        "36244981": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36244981.lrc?v=1796331512"
+          }
+        },
+        "36244982": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36244982.lrc?v=1796331512"
+          }
+        },
+        "36244990": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36244990.lrc?v=1796331512"
+          }
+        },
+        "36244992": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36244992.lrc?v=1796331512"
+          }
+        },
+        "36244994": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36244994.lrc?v=1796331512"
+          }
+        },
+        "36244996": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36244996.lrc?v=1796331512"
+          }
+        },
+        "36244998": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36244998.lrc?v=1796331512"
+          }
+        },
+        "36245002": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36245002.lrc?v=1796331512"
+          }
+        },
+        "36245003": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36245003.lrc?v=1796331512"
+          }
+        },
         "36271886": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36271886.lrc?v=1795553682"
@@ -5951,6 +6038,16 @@
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/45551598.lrc?v=1795089906"
           },
           "title": "Кокаин"
+        },
+        "45650034": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/45650034.lrc?v=1796331512"
+          }
+        },
+        "45650037": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/45650037.lrc?v=1796331512"
+          }
         },
         "46948485": {
           "__fckCensor": {
@@ -16980,6 +17077,51 @@
         {
           "trackIds": [
             {
+              "durationMs": 187458,
+              "id": 36244981,
+              "v": 1796331506
+            },
+            {
+              "durationMs": 294246,
+              "id": 36244982,
+              "v": 1796331506
+            },
+            {
+              "durationMs": 142606,
+              "id": 36244990,
+              "v": 1796331508
+            },
+            {
+              "durationMs": 214077,
+              "id": 36244992,
+              "v": 1796331509
+            },
+            {
+              "durationMs": 180274,
+              "id": 36244994,
+              "v": 1796331509
+            },
+            {
+              "durationMs": 165985,
+              "id": 36244996,
+              "v": 1796331510
+            },
+            {
+              "durationMs": 170452,
+              "id": 36244998,
+              "v": 1796331510
+            },
+            {
+              "durationMs": 229985,
+              "id": 36245002,
+              "v": 1796331511
+            },
+            {
+              "durationMs": 154517,
+              "id": 36245003,
+              "v": 1796331512
+            },
+            {
               "durationMs": 173061,
               "id": 40498611,
               "v": 1796317980
@@ -16995,9 +17137,19 @@
               "v": 1796253870
             },
             {
+              "durationMs": 285516,
+              "id": 45650034,
+              "v": 1796331507
+            },
+            {
               "durationMs": 204168,
               "id": 45650036,
               "v": 1796318357
+            },
+            {
+              "durationMs": 219677,
+              "id": 45650037,
+              "v": 1796331508
             },
             {
               "durationMs": 182922,
