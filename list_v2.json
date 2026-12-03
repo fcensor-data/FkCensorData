@@ -4465,6 +4465,11 @@
         "137300017": {
           "title": "так похуй"
         },
+        "137300019": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/137300019.lrc?v=1796332240"
+          }
+        },
         "137472446": {
           "title": "таблетки"
         },
@@ -10048,7 +10053,11 @@
             135266727,
             136901411,
             137300017,
-            137300019,
+            {
+              "durationMs": 99109,
+              "id": 137300019,
+              "v": 1796332240
+            },
             138207906,
             {
               "durationMs": 135758,
