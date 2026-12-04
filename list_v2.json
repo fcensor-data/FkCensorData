@@ -2349,6 +2349,36 @@
             ]
           ]
         },
+        "41250972": {
+          "volumes": [
+            [
+              {
+                "id": "35006111"
+              },
+              {
+                "id": "35006112"
+              },
+              {
+                "id": "35006113"
+              },
+              {
+                "id": "35006115"
+              },
+              {
+                "id": "35006116"
+              },
+              {
+                "id": "35006118"
+              },
+              {
+                "id": "600000001000252"
+              },
+              {
+                "id": "600000001000253"
+              }
+            ]
+          ]
+        },
         "41831097": {
           "__fckCensor": {
             "insertionIndex": -2,
@@ -5457,6 +5487,21 @@
         "35006111": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/35006111.lrc?v=1795909210"
+          }
+        },
+        "35006115": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/35006115.txt?v=1796375568"
+          }
+        },
+        "35006116": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/35006116.lrc?v=1796375568"
+          }
+        },
+        "35006118": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/35006118.txt?v=1796375568"
           }
         },
         "35006179": {
@@ -9232,6 +9277,38 @@
             }
           ],
           "title": "03_00"
+        },
+        "600000001000252": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000252.lrc?v=1796375568"
+          },
+          "artists": [
+            {
+              "id": 4480055,
+              "name": "Boulevard Depo"
+            },
+            {
+              "id": 4439048,
+              "name": "i61"
+            }
+          ],
+          "title": "Rare U"
+        },
+        "600000001000253": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000253.txt?v=1796375568"
+          },
+          "artists": [
+            {
+              "id": 4480055,
+              "name": "Boulevard Depo"
+            },
+            {
+              "id": 4439048,
+              "name": "i61"
+            }
+          ],
+          "title": "Rare Swagg Boom"
         },
         "60051505": {
           "__fckCensor": {
@@ -17164,6 +17241,31 @@
               "v": 1796332029
             },
             {
+              "durationMs": 138557,
+              "id": 35006112,
+              "v": 1796375565
+            },
+            {
+              "durationMs": 156059,
+              "id": 35006113,
+              "v": 1796375565
+            },
+            {
+              "durationMs": 176042,
+              "id": 35006115,
+              "v": 1796375566
+            },
+            {
+              "durationMs": 215801,
+              "id": 35006116,
+              "v": 1796375566
+            },
+            {
+              "durationMs": 185995,
+              "id": 35006118,
+              "v": 1796375567
+            },
+            {
               "durationMs": 187458,
               "id": 36244981,
               "v": 1796331506
@@ -17457,6 +17559,16 @@
               "durationMs": 141048,
               "id": 153140867,
               "v": 1796318056
+            },
+            {
+              "durationMs": 241061,
+              "id": 600000001000252,
+              "v": 1796375567
+            },
+            {
+              "durationMs": 174815,
+              "id": 600000001000253,
+              "v": 1796375568
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%"
