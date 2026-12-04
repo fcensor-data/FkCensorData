@@ -1418,6 +1418,39 @@
             ]
           ]
         },
+        "2000000022": {
+          "artists": [
+            {
+              "id": 7127562,
+              "name": "LAZZY2WICE"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000022.jpg",
+          "releaseDate": "2022-07-15T00:00:00+03:00",
+          "title": "The Blind Victim",
+          "volumes": [
+            [
+              {
+                "id": "600000001000254"
+              },
+              {
+                "id": "600000001000255"
+              },
+              {
+                "id": "600000001000256"
+              },
+              {
+                "id": "600000001000257"
+              },
+              {
+                "id": "600000001000258"
+              },
+              {
+                "id": "600000001000259"
+              }
+            ]
+          ]
+        },
         "22249217": {
           "volumes": [
             [
@@ -9324,6 +9357,60 @@
             }
           ],
           "title": "Rare Swagg Boom"
+        },
+        "600000001000254": {
+          "artists": [
+            {
+              "id": 7127562,
+              "name": "LAZZY2WICE"
+            }
+          ],
+          "title": "Arms Ripped Off"
+        },
+        "600000001000255": {
+          "artists": [
+            {
+              "id": 7127562,
+              "name": "LAZZY2WICE"
+            }
+          ],
+          "title": "Scars and Burns"
+        },
+        "600000001000256": {
+          "artists": [
+            {
+              "id": 7127562,
+              "name": "LAZZY2WICE"
+            }
+          ],
+          "title": "Thank God I'm Blind"
+        },
+        "600000001000257": {
+          "artists": [
+            {
+              "id": 7127562,
+              "name": "LAZZY2WICE"
+            }
+          ],
+          "title": "Your Brains Are On the Walls"
+        },
+        "600000001000258": {
+          "artists": [
+            {
+              "id": 7127562,
+              "name": "LAZZY2WICE"
+            }
+          ],
+          "title": "Do You Pray?"
+        },
+        "600000001000259": {
+          "artists": [
+            {
+              "id": 7127562,
+              "name": "LAZZY2WICE"
+            }
+          ],
+          "title": "Closed Doors"
         },
         "60051505": {
           "__fckCensor": {
@@ -17604,6 +17691,36 @@
               "durationMs": 174815,
               "id": 600000001000253,
               "v": 1796375568
+            },
+            {
+              "durationMs": 136202,
+              "id": 600000001000254,
+              "v": 1796383896
+            },
+            {
+              "durationMs": 118230,
+              "id": 600000001000255,
+              "v": 1796383896
+            },
+            {
+              "durationMs": 138762,
+              "id": 600000001000256,
+              "v": 1796383897
+            },
+            {
+              "durationMs": 132780,
+              "id": 600000001000257,
+              "v": 1796383897
+            },
+            {
+              "durationMs": 121913,
+              "id": 600000001000258,
+              "v": 1796383898
+            },
+            {
+              "durationMs": 149786,
+              "id": 600000001000259,
+              "v": 1796383898
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%"
