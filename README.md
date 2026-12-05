@@ -1941,6 +1941,7 @@
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/9837520/2f5c32db.a.32813148-1/200x200"> | [Ресницы](https://music.yandex.ru/track/129946030) | [Братья Грим](https://music.yandex.ru/artist/41173) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/14651289/8b9b8a08.a.35482555-1/200x200"> | [Никуда не опаздывал](https://music.yandex.ru/track/136299256) | [Брутто](https://music.yandex.ru/artist/6627405) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/14183125/3fdf9dc5.a.35223286-1/200x200"> | [орви шансон](https://music.yandex.ru/track/135706401) | [бэйби гога](https://music.yandex.ru/artist/23711551) |
+| <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/12554677/2cb2dbd0.a.21294379-2/200x200"> | [Девочка-Кринж](https://music.yandex.ru/track/101121338) | [Валентин Дядька](https://music.yandex.ru/artist/5005825) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000001.png"> | 45 лет | [Валентин Стрыкало](https://music.yandex.ru/artist/453589) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000003.png"> | 92 | [Валентин Стрыкало](https://music.yandex.ru/artist/453589) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000001.png"> | Gay Porn | [Валентин Стрыкало](https://music.yandex.ru/artist/453589) |
