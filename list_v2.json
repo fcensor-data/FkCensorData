@@ -4805,6 +4805,11 @@
             }
           ]
         },
+        "144973120": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/144973120.lrc?v=1796490244"
+          }
+        },
         "145054524": {
           "__fckCensor": {
             "insertionIndex": 2
@@ -18153,6 +18158,11 @@
               "durationMs": 118831,
               "id": 143243404,
               "v": 1796254702
+            },
+            {
+              "durationMs": 115487,
+              "id": 144973120,
+              "v": 1796490244
             },
             {
               "durationMs": 94681,
