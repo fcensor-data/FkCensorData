@@ -4342,6 +4342,11 @@
         "125996700": {
           "title": "Narcotic"
         },
+        "126242677": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/126242677.lrc?v=1796582846"
+          }
+        },
         "126242681": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/126242681.lrc?v=1796582816"
@@ -18123,6 +18128,11 @@
               "durationMs": 136766,
               "id": 125338838,
               "v": 1796485266
+            },
+            {
+              "durationMs": 137674,
+              "id": 126242677,
+              "v": 1796582846
             },
             {
               "durationMs": 118356,
