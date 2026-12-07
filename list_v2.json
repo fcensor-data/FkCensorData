@@ -1469,6 +1469,69 @@
             ]
           ]
         },
+        "2000000024": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000024.jpg",
+          "releaseDate": "2026-11-20T00:00:00+03:00",
+          "title": "Toxicity",
+          "volumes": [
+            [
+              {
+                "id": "600000001000261"
+              },
+              {
+                "id": "600000001000262"
+              },
+              {
+                "id": "600000001000263"
+              },
+              {
+                "id": "600000001000264"
+              },
+              {
+                "id": "600000001000265"
+              },
+              {
+                "id": "600000001000266"
+              },
+              {
+                "id": "600000001000267"
+              },
+              {
+                "id": "600000001000268"
+              },
+              {
+                "id": "600000001000269"
+              },
+              {
+                "id": "600000001000270"
+              },
+              {
+                "id": "600000001000271"
+              },
+              {
+                "id": "600000001000272"
+              },
+              {
+                "id": "600000001000273"
+              },
+              {
+                "id": "600000001000274"
+              },
+              {
+                "id": "600000001000275"
+              },
+              {
+                "id": "600000001000276"
+              }
+            ]
+          ]
+        },
         "22249217": {
           "volumes": [
             [
@@ -9603,6 +9666,150 @@
             }
           ],
           "title": "12"
+        },
+        "600000001000261": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Prison Song"
+        },
+        "600000001000262": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Needles"
+        },
+        "600000001000263": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Deer Dance"
+        },
+        "600000001000264": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Jet Pilot"
+        },
+        "600000001000265": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "X"
+        },
+        "600000001000266": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Chop Suey!"
+        },
+        "600000001000267": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Bounce"
+        },
+        "600000001000268": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Forest"
+        },
+        "600000001000269": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "ATWA"
+        },
+        "600000001000270": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Science (Ft. Arto Tunçboyacıyan)"
+        },
+        "600000001000271": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Shimmy"
+        },
+        "600000001000272": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Toxicity"
+        },
+        "600000001000273": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Psycho"
+        },
+        "600000001000274": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Aerials"
+        },
+        "600000001000275": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Der Voghormia (Ft. Arto Tunçboyacıyan)"
+        },
+        "600000001000276": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Johnny"
         },
         "60051505": {
           "__fckCensor": {
@@ -18288,6 +18495,86 @@
               "durationMs": 197068,
               "id": 600000001000260,
               "v": 1796485161
+            },
+            {
+              "durationMs": 201538,
+              "id": 600000001000261,
+              "v": 1796659890
+            },
+            {
+              "durationMs": 193573,
+              "id": 600000001000262,
+              "v": 1796659891
+            },
+            {
+              "durationMs": 174933,
+              "id": 600000001000263,
+              "v": 1796659891
+            },
+            {
+              "durationMs": 127147,
+              "id": 600000001000264,
+              "v": 1796659892
+            },
+            {
+              "durationMs": 118160,
+              "id": 600000001000265,
+              "v": 1796659892
+            },
+            {
+              "durationMs": 211120,
+              "id": 600000001000266,
+              "v": 1796659893
+            },
+            {
+              "durationMs": 114227,
+              "id": 600000001000267,
+              "v": 1796659893
+            },
+            {
+              "durationMs": 240107,
+              "id": 600000001000268,
+              "v": 1796659894
+            },
+            {
+              "durationMs": 176200,
+              "id": 600000001000269,
+              "v": 1796659894
+            },
+            {
+              "durationMs": 162667,
+              "id": 600000001000270,
+              "v": 1796659895
+            },
+            {
+              "durationMs": 110800,
+              "id": 600000001000271,
+              "v": 1796659895
+            },
+            {
+              "durationMs": 218959,
+              "id": 600000001000272,
+              "v": 1796659896
+            },
+            {
+              "durationMs": 225893,
+              "id": 600000001000273,
+              "v": 1796659896
+            },
+            {
+              "durationMs": 371096,
+              "id": 600000001000274,
+              "v": 1796659897
+            },
+            {
+              "durationMs": 135135,
+              "id": 600000001000275,
+              "v": 1796659897
+            },
+            {
+              "durationMs": 127640,
+              "id": 600000001000276,
+              "v": 1796659898
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%"
