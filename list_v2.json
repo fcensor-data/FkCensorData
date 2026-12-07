@@ -1532,6 +1532,57 @@
             ]
           ]
         },
+        "2000000025": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000025.jpg",
+          "releaseDate": "2005-11-22T00:00:00+03:00",
+          "title": "Hypnotize",
+          "volumes": [
+            [
+              {
+                "id": "600000001000277"
+              },
+              {
+                "id": "600000001000278"
+              },
+              {
+                "id": "600000001000279"
+              },
+              {
+                "id": "600000001000280"
+              },
+              {
+                "id": "600000001000281"
+              },
+              {
+                "id": "600000001000282"
+              },
+              {
+                "id": "600000001000283"
+              },
+              {
+                "id": "600000001000284"
+              },
+              {
+                "id": "600000001000285"
+              },
+              {
+                "id": "600000001000286"
+              },
+              {
+                "id": "600000001000287"
+              },
+              {
+                "id": "600000001000288"
+              }
+            ]
+          ]
+        },
         "22249217": {
           "volumes": [
             [
@@ -9810,6 +9861,114 @@
             }
           ],
           "title": "Johnny"
+        },
+        "600000001000277": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Attack"
+        },
+        "600000001000278": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Dreaming"
+        },
+        "600000001000279": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Kill Rock ‘n Roll"
+        },
+        "600000001000280": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Hypnotize"
+        },
+        "600000001000281": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Stealing Society"
+        },
+        "600000001000282": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Tentative"
+        },
+        "600000001000283": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "U-Fig"
+        },
+        "600000001000284": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Holy Mountains"
+        },
+        "600000001000285": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Vicinity of Obscenity"
+        },
+        "600000001000286": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "She’s Like Heroin"
+        },
+        "600000001000287": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Lonely Day"
+        },
+        "600000001000288": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Soldier Side"
         },
         "60051505": {
           "__fckCensor": {
@@ -18575,9 +18734,74 @@
               "durationMs": 127640,
               "id": 600000001000276,
               "v": 1796659898
+            },
+            {
+              "durationMs": 186467,
+              "id": 600000001000277,
+              "v": 1796660080
+            },
+            {
+              "durationMs": 239867,
+              "id": 600000001000278,
+              "v": 1796660081
+            },
+            {
+              "durationMs": 147960,
+              "id": 600000001000279,
+              "v": 1796660081
+            },
+            {
+              "durationMs": 189440,
+              "id": 600000001000280,
+              "v": 1796660082
+            },
+            {
+              "durationMs": 178000,
+              "id": 600000001000281,
+              "v": 1796660082
+            },
+            {
+              "durationMs": 216533,
+              "id": 600000001000282,
+              "v": 1796660083
+            },
+            {
+              "durationMs": 175267,
+              "id": 600000001000283,
+              "v": 1796660083
+            },
+            {
+              "durationMs": 328867,
+              "id": 600000001000284,
+              "v": 1796660084
+            },
+            {
+              "durationMs": 171800,
+              "id": 600000001000285,
+              "v": 1796660084
+            },
+            {
+              "durationMs": 164258,
+              "id": 600000001000286,
+              "v": 1796660085
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_18/refs/heads/main/tracks/%%"
+        },
+        {
+          "trackIds": [
+            {
+              "durationMs": 167907,
+              "id": 600000001000287,
+              "v": 1796660091
+            },
+            {
+              "durationMs": 220267,
+              "id": 600000001000288,
+              "v": 1796660091
+            }
+          ],
+          "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/%%"
         }
       ]
     }
