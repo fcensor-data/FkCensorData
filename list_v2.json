@@ -1685,6 +1685,69 @@
             ]
           ]
         },
+        "2000000028": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000028.jpg",
+          "releaseDate": "2002-11-26T00:00:00+03:00",
+          "title": "Steal This Album!",
+          "volumes": [
+            [
+              {
+                "id": "600000001000313"
+              },
+              {
+                "id": "600000001000314"
+              },
+              {
+                "id": "600000001000315"
+              },
+              {
+                "id": "600000001000316"
+              },
+              {
+                "id": "600000001000317"
+              },
+              {
+                "id": "600000001000318"
+              },
+              {
+                "id": "600000001000319"
+              },
+              {
+                "id": "600000001000320"
+              },
+              {
+                "id": "600000001000321"
+              },
+              {
+                "id": "600000001000322"
+              },
+              {
+                "id": "600000001000323"
+              },
+              {
+                "id": "600000001000324"
+              },
+              {
+                "id": "600000001000325"
+              },
+              {
+                "id": "600000001000326"
+              },
+              {
+                "id": "600000001000327"
+              },
+              {
+                "id": "600000001000328"
+              }
+            ]
+          ]
+        },
         "22249217": {
           "volumes": [
             [
@@ -10437,6 +10500,195 @@
             }
           ],
           "title": "P.L.U.C.K."
+        },
+        "600000001000313": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000313.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Chic 'N' Stu"
+        },
+        "600000001000314": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000314.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Innervision"
+        },
+        "600000001000315": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Bubbles (Ft. Arto Tunçboyacıyan)"
+        },
+        "600000001000316": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000316.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Boom!"
+        },
+        "600000001000317": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000317.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Nüguns"
+        },
+        "600000001000318": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000318.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "A.D.D. (American Dream Denial)"
+        },
+        "600000001000319": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000319.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Mr. Jack"
+        },
+        "600000001000320": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000320.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "I-E-A-I-A-I-O"
+        },
+        "600000001000321": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000321.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "36"
+        },
+        "600000001000322": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000322.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Pictures"
+        },
+        "600000001000323": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000323.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Highway Song"
+        },
+        "600000001000324": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000324.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Fuck the System"
+        },
+        "600000001000325": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000325.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Ego Brain"
+        },
+        "600000001000326": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000326.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Thetawaves"
+        },
+        "600000001000327": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000327.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Roulette"
+        },
+        "600000001000328": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000328.lrc?v=1796660838"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Streamline"
         },
         "60051505": {
           "__fckCensor": {
@@ -19387,6 +19639,86 @@
               "durationMs": 217872,
               "id": 600000001000312,
               "v": 1796660458
+            },
+            {
+              "durationMs": 143673,
+              "id": 600000001000313,
+              "v": 1796660830
+            },
+            {
+              "durationMs": 153809,
+              "id": 600000001000314,
+              "v": 1796660831
+            },
+            {
+              "durationMs": 117920,
+              "id": 600000001000315,
+              "v": 1796660831
+            },
+            {
+              "durationMs": 134949,
+              "id": 600000001000316,
+              "v": 1796660832
+            },
+            {
+              "durationMs": 150387,
+              "id": 600000001000317,
+              "v": 1796660832
+            },
+            {
+              "durationMs": 198531,
+              "id": 600000001000318,
+              "v": 1796660833
+            },
+            {
+              "durationMs": 249678,
+              "id": 600000001000319,
+              "v": 1796660833
+            },
+            {
+              "durationMs": 188630,
+              "id": 600000001000320,
+              "v": 1796660834
+            },
+            {
+              "durationMs": 46367,
+              "id": 600000001000321,
+              "v": 1796660834
+            },
+            {
+              "durationMs": 126354,
+              "id": 600000001000322,
+              "v": 1796660835
+            },
+            {
+              "durationMs": 193672,
+              "id": 600000001000323,
+              "v": 1796660836
+            },
+            {
+              "durationMs": 133895,
+              "id": 600000001000324,
+              "v": 1796660836
+            },
+            {
+              "durationMs": 201953,
+              "id": 600000001000325,
+              "v": 1796660837
+            },
+            {
+              "durationMs": 156630,
+              "id": 600000001000326,
+              "v": 1796660837
+            },
+            {
+              "durationMs": 201247,
+              "id": 600000001000327,
+              "v": 1796660838
+            },
+            {
+              "durationMs": 217626,
+              "id": 600000001000328,
+              "v": 1796660838
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/%%"
