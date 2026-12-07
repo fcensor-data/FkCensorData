@@ -1631,6 +1631,60 @@
             ]
           ]
         },
+        "2000000027": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000027.jpg",
+          "releaseDate": "1998-06-30T00:00:00+03:00",
+          "title": "System of a Down",
+          "volumes": [
+            [
+              {
+                "id": "600000001000300"
+              },
+              {
+                "id": "600000001000301"
+              },
+              {
+                "id": "600000001000302"
+              },
+              {
+                "id": "600000001000303"
+              },
+              {
+                "id": "600000001000304"
+              },
+              {
+                "id": "600000001000305"
+              },
+              {
+                "id": "600000001000306"
+              },
+              {
+                "id": "600000001000307"
+              },
+              {
+                "id": "600000001000308"
+              },
+              {
+                "id": "600000001000309"
+              },
+              {
+                "id": "600000001000310"
+              },
+              {
+                "id": "600000001000311"
+              },
+              {
+                "id": "600000001000312"
+              }
+            ]
+          ]
+        },
         "22249217": {
           "volumes": [
             [
@@ -10227,6 +10281,162 @@
             }
           ],
           "title": "Lost in Hollywood"
+        },
+        "600000001000300": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000300.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Suite-Pee"
+        },
+        "600000001000301": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000301.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Know"
+        },
+        "600000001000302": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000302.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Sugar"
+        },
+        "600000001000303": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000303.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Suggestions"
+        },
+        "600000001000304": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000304.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Spiders"
+        },
+        "600000001000305": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000305.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "DDevil"
+        },
+        "600000001000306": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000306.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Soil"
+        },
+        "600000001000307": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000307.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "War?"
+        },
+        "600000001000308": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000308.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Mind"
+        },
+        "600000001000309": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000309.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Peephole"
+        },
+        "600000001000310": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000310.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "CUBErt"
+        },
+        "600000001000311": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000311.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Darts"
+        },
+        "600000001000312": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/600000001000312.lrc?v=1796660458"
+          },
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "P.L.U.C.K."
         },
         "60051505": {
           "__fckCensor": {
@@ -19112,6 +19322,71 @@
               "durationMs": 320731,
               "id": 600000001000299,
               "v": 1796660221
+            },
+            {
+              "durationMs": 151879,
+              "id": 600000001000300,
+              "v": 1796660452
+            },
+            {
+              "durationMs": 176733,
+              "id": 600000001000301,
+              "v": 1796660452
+            },
+            {
+              "durationMs": 153835,
+              "id": 600000001000302,
+              "v": 1796660453
+            },
+            {
+              "durationMs": 163933,
+              "id": 600000001000303,
+              "v": 1796660453
+            },
+            {
+              "durationMs": 216333,
+              "id": 600000001000304,
+              "v": 1796660454
+            },
+            {
+              "durationMs": 103109,
+              "id": 600000001000305,
+              "v": 1796660454
+            },
+            {
+              "durationMs": 205800,
+              "id": 600000001000306,
+              "v": 1796660455
+            },
+            {
+              "durationMs": 160493,
+              "id": 600000001000307,
+              "v": 1796660456
+            },
+            {
+              "durationMs": 376107,
+              "id": 600000001000308,
+              "v": 1796660456
+            },
+            {
+              "durationMs": 244093,
+              "id": 600000001000309,
+              "v": 1796660457
+            },
+            {
+              "durationMs": 109133,
+              "id": 600000001000310,
+              "v": 1796660457
+            },
+            {
+              "durationMs": 162600,
+              "id": 600000001000311,
+              "v": 1796660458
+            },
+            {
+              "durationMs": 217872,
+              "id": 600000001000312,
+              "v": 1796660458
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/%%"
