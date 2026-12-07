@@ -6489,6 +6489,11 @@
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/43204417.lrc?v=1795552953"
           }
         },
+        "43503873": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/43503873.txt?v=1796664657"
+          }
+        },
         "43503883": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/43503883.lrc?v=1796664626"
@@ -19644,6 +19649,11 @@
               "durationMs": 222119,
               "id": 38563420,
               "v": 1796664593
+            },
+            {
+              "durationMs": 109143,
+              "id": 43503873,
+              "v": 1796664657
             },
             {
               "durationMs": 98194,
