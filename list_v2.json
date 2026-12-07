@@ -1583,6 +1583,54 @@
             ]
           ]
         },
+        "2000000026": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "coverUri": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000026.jpg",
+          "releaseDate": "2005-05-17T00:00:00+03:00",
+          "title": "Mezmerize",
+          "volumes": [
+            [
+              {
+                "id": "600000001000289"
+              },
+              {
+                "id": "600000001000290"
+              },
+              {
+                "id": "600000001000291"
+              },
+              {
+                "id": "600000001000292"
+              },
+              {
+                "id": "600000001000293"
+              },
+              {
+                "id": "600000001000294"
+              },
+              {
+                "id": "600000001000295"
+              },
+              {
+                "id": "600000001000296"
+              },
+              {
+                "id": "600000001000297"
+              },
+              {
+                "id": "600000001000298"
+              },
+              {
+                "id": "600000001000299"
+              }
+            ]
+          ]
+        },
         "22249217": {
           "volumes": [
             [
@@ -9969,6 +10017,105 @@
             }
           ],
           "title": "Soldier Side"
+        },
+        "600000001000289": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Soldier Side - Intro"
+        },
+        "600000001000290": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "B.Y.O.B."
+        },
+        "600000001000291": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Revenga"
+        },
+        "600000001000292": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Cigaro"
+        },
+        "600000001000293": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Radio/Video"
+        },
+        "600000001000294": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "This Cocaine Makes Me Feel Like I’m on This Song"
+        },
+        "600000001000295": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Violent Pornography"
+        },
+        "600000001000296": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Question!"
+        },
+        "600000001000297": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Sad Statue"
+        },
+        "600000001000298": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Old School Hollywood"
+        },
+        "600000001000299": {
+          "artists": [
+            {
+              "id": 67437,
+              "name": "System of A Down"
+            }
+          ],
+          "title": "Lost in Hollywood"
         },
         "60051505": {
           "__fckCensor": {
@@ -18799,6 +18946,61 @@
               "durationMs": 220267,
               "id": 600000001000288,
               "v": 1796660091
+            },
+            {
+              "durationMs": 63713,
+              "id": 600000001000289,
+              "v": 1796660215
+            },
+            {
+              "durationMs": 255011,
+              "id": 600000001000290,
+              "v": 1796660216
+            },
+            {
+              "durationMs": 228075,
+              "id": 600000001000291,
+              "v": 1796660216
+            },
+            {
+              "durationMs": 131736,
+              "id": 600000001000292,
+              "v": 1796660217
+            },
+            {
+              "durationMs": 249260,
+              "id": 600000001000293,
+              "v": 1796660217
+            },
+            {
+              "durationMs": 128287,
+              "id": 600000001000294,
+              "v": 1796660218
+            },
+            {
+              "durationMs": 211383,
+              "id": 600000001000295,
+              "v": 1796660219
+            },
+            {
+              "durationMs": 200647,
+              "id": 600000001000296,
+              "v": 1796660219
+            },
+            {
+              "durationMs": 205845,
+              "id": 600000001000297,
+              "v": 1796660220
+            },
+            {
+              "durationMs": 176901,
+              "id": 600000001000298,
+              "v": 1796660220
+            },
+            {
+              "durationMs": 320731,
+              "id": 600000001000299,
+              "v": 1796660221
             }
           ],
           "urlTemplate": "raw.githubusercontent.com/fcensor-data/FkCensorData_19/refs/heads/main/tracks/%%"
