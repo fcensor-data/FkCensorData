@@ -1213,6 +1213,7 @@
 |  | [Почти всегда](https://music.yandex.ru/track/42976442) | [Kuznetsky Squad](https://music.yandex.ru/artist/5312447) |
 |  | [Сквад](https://music.yandex.ru/track/36879868) | [Kuznetsky Squad](https://music.yandex.ru/artist/5312447) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000022.jpg"> | Arms Ripped Off | [LAZZY2WICE](https://music.yandex.ru/artist/7127562) |
+| <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10210263/2c79bde7.a.27410742-1/200x200"> | [Christ](https://music.yandex.ru/track/117446248) | [LAZZY2WICE](https://music.yandex.ru/artist/7127562) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000022.jpg"> | Closed Doors | [LAZZY2WICE](https://music.yandex.ru/artist/7127562) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/17730916/bde86666.a.17624262-2/200x200"> | [Dieforthis](https://music.yandex.ru/track/89680487) | [LAZZY2WICE](https://music.yandex.ru/artist/7127562) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000022.jpg"> | Do You Pray? | [LAZZY2WICE](https://music.yandex.ru/artist/7127562) |
