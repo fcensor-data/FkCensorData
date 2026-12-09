@@ -6008,9 +6008,44 @@
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212190.lrc?v=1795089906"
           }
         },
+        "147212191": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212191.lrc?v=1796836777"
+          }
+        },
         "147212193": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212193.lrc?v=1794846703"
+          }
+        },
+        "147212199": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212199.lrc?v=1796836776"
+          }
+        },
+        "147212201": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212201.txt?v=1796836776"
+          }
+        },
+        "147212203": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212203.txt?v=1796836775"
+          }
+        },
+        "147212205": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212205.lrc?v=1796836775"
+          }
+        },
+        "147212206": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212206.lrc?v=1796836774"
+          }
+        },
+        "147212214": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/147212214.lrc?v=1796836774"
           }
         },
         "147251586": {
@@ -6927,6 +6962,11 @@
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/29851853.lrc?v=1796664345"
           }
         },
+        "29851854": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/29851854.lrc?v=1796836772"
+          }
+        },
         "29851855": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/29851855.lrc?v=1795983184"
@@ -7268,6 +7308,21 @@
         "36161925": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36161925.lrc?v=1795901229"
+          }
+        },
+        "36161938": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36161938.lrc?v=1796836773"
+          }
+        },
+        "36161939": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36161939.lrc?v=1796836773"
+          }
+        },
+        "36161941": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36161941.lrc?v=1796836772"
           }
         },
         "36244981": {
@@ -14294,7 +14349,11 @@
               "id": 25738208
             },
             29508050,
-            29851854,
+            {
+              "durationMs": 225048,
+              "id": 29851854,
+              "v": 1796836772
+            },
             31192330,
             32988400,
             35476145,
@@ -14325,8 +14384,9 @@
               "id": 48591482
             },
             {
-              "durationMs": 199135,
-              "id": 48592076
+              "durationMs": 199250,
+              "id": 48592076,
+              "v": 1796836772
             },
             {
               "durationMs": 235027,
@@ -14728,7 +14788,11 @@
             142795082,
             147212200,
             147212202,
-            147212206,
+            {
+              "durationMs": 231120,
+              "id": 147212206,
+              "v": 1796836774
+            },
             147212215,
             147651926,
             147993029,
@@ -23901,6 +23965,26 @@
               "v": 1796672412
             },
             {
+              "durationMs": 162587,
+              "id": 36161905,
+              "v": 1796836778
+            },
+            {
+              "durationMs": 121973,
+              "id": 36161938,
+              "v": 1796836773
+            },
+            {
+              "durationMs": 197613,
+              "id": 36161939,
+              "v": 1796836773
+            },
+            {
+              "durationMs": 120747,
+              "id": 36161941,
+              "v": 1796836772
+            },
+            {
               "durationMs": 159193,
               "id": 38559870,
               "v": 1796719575
@@ -24434,6 +24518,41 @@
               "durationMs": 209685,
               "id": 145498687,
               "v": 1796668484
+            },
+            {
+              "durationMs": 281227,
+              "id": 147212191,
+              "v": 1796836777
+            },
+            {
+              "durationMs": 291680,
+              "id": 147212196,
+              "v": 1796836777
+            },
+            {
+              "durationMs": 330000,
+              "id": 147212199,
+              "v": 1796836776
+            },
+            {
+              "durationMs": 62693,
+              "id": 147212201,
+              "v": 1796836776
+            },
+            {
+              "durationMs": 307240,
+              "id": 147212203,
+              "v": 1796836775
+            },
+            {
+              "durationMs": 33693,
+              "id": 147212205,
+              "v": 1796836775
+            },
+            {
+              "durationMs": 255680,
+              "id": 147212214,
+              "v": 1796836774
             },
             {
               "durationMs": 133172,
