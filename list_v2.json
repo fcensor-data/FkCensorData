@@ -8534,6 +8534,12 @@
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/50571451.lrc?v=1795895080"
           }
         },
+        "50571460": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/50571460.lrc?v=1796836655"
+          },
+          "title": "Загорела гидропоника"
+        },
         "50636410": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/50636410.txt?v=1796668328"
@@ -23983,6 +23989,11 @@
               "durationMs": 139886,
               "id": 48919435,
               "v": 1796668488
+            },
+            {
+              "durationMs": 207050,
+              "id": 50571460,
+              "v": 1796836655
             },
             {
               "durationMs": 168047,
