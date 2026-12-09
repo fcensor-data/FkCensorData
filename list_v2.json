@@ -7367,6 +7367,11 @@
           "coverUri": "t2.genius.com/unsafe/%%/https%3A%2F%2Fimages.genius.com%2F657524f9697d1c1da8aacc1bafe756b4.1000x1000x1.png",
           "title": "Отсиди"
         },
+        "36063269": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36063269.lrc?v=1796838909"
+          }
+        },
         "36063272": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/36063272.lrc?v=1794846703"
@@ -24270,6 +24275,11 @@
               "durationMs": 157962,
               "id": 35681865,
               "v": 1796672412
+            },
+            {
+              "durationMs": 258995,
+              "id": 36063269,
+              "v": 1796838909
             },
             {
               "durationMs": 162587,
