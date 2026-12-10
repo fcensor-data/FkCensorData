@@ -721,6 +721,7 @@
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000004.jpg"> | ЭТО FACE | [FACE](https://music.yandex.ru/artist/5330511) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000010.png"> | ЮМОРИСТ | [FACE](https://music.yandex.ru/artist/5330511) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000007.jpg"> | Я бы умер | [FACE](https://music.yandex.ru/artist/5330511) |
+| <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16469857/c460d5f1.a.39087043-1/200x200"> | [Blow Me](https://music.yandex.ru/track/144936716) | [fakemink](https://music.yandex.ru/artist/22297187) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/17659240/6e6de239.a.43314883-2/200x200"> | [ШТРАФНАЯ](https://music.yandex.ru/track/154262607) | [fat x!](https://music.yandex.ru/artist/25072168) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/15018579/4965d809.a.4461600-2/200x200"> | [Память](https://music.yandex.ru/track/68039300) | [FEDUK](https://music.yandex.ru/artist/4623476) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/10126140/27ef2e2c.a.32252131-1/200x200"> | [ATL Flow](https://music.yandex.ru/track/128507538) | [FENDIGLOCK](https://music.yandex.ru/artist/8317666) |
