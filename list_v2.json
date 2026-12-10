@@ -9103,6 +9103,11 @@
           },
           "title": "Розовый Блант"
         },
+        "54798445": {
+          "__fckCensor": {
+            "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/54798445.lrc?v=1796883362"
+          }
+        },
         "55103258": {
           "__fckCensor": {
             "lyrics": "raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/lyrics/55103258.lrc?v=1796675717"
@@ -25339,6 +25344,11 @@
               "durationMs": 154111,
               "id": 48591527,
               "v": 1796883058
+            },
+            {
+              "durationMs": 193538,
+              "id": 54798445,
+              "v": 1796883362
             },
             {
               "durationMs": 319991,
