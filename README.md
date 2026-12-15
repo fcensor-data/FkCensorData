@@ -3246,6 +3246,7 @@
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/14270105/d3a622dd.a.36687772-7/200x200"> | [Сеня](https://music.yandex.ru/track/139307354) | [ФРЭНК](https://music.yandex.ru/artist/11093266) |
 | <img width="64" height="64" src="https://raw.githubusercontent.com/fcensor-data/FkCensorData/refs/heads/main/covers/2000000017.jpg"> | Иуда | [Хаски](https://music.yandex.ru/artist/3095130) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16154377/e3988ef1.a.216888-4/200x200"> | [Когда ты курила](https://music.yandex.ru/track/30854546) | [Хроноп](https://music.yandex.ru/artist/426143) |
+| <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/20113429/2ce91a4a.a.26912413-6/200x200"> | [Нежная](https://music.yandex.ru/track/116282135) | [Цинк Уродов](https://music.yandex.ru/artist/4784753) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16154377/310c5ac9.a.13137547-2/200x200"> | [Двадцать десять](https://music.yandex.ru/track/74969515) | [ЧБ](https://music.yandex.ru/artist/8979369) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16508792/00676171.a.13173585-3/200x200"> | [Мне бы в небо](https://music.yandex.ru/track/75112275) | [ЧБ](https://music.yandex.ru/artist/8979369) |
 | <img width="64" height="64" src="https://avatars.yandex.net/get-music-content/16508792/00676171.a.13173585-3/200x200"> | [Уралрэп](https://music.yandex.ru/track/75112280) | [ЧБ](https://music.yandex.ru/artist/8979369) |
